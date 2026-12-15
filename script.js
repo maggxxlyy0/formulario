@@ -11,7 +11,10 @@ if (formCadastro) {
     if (nome == "" || idade == "" || senha == "") {
       msg.innerHTML = "Preencha tudo!";
     } else {
-      msg.innerHTML = "Ola " + nome + ", seu cadastro foi feito!";
+     msg.innerHTML = "Ola " + nome + ", seu cadastro foi feito! Entrando...";
+setTimeout(function() {
+  window.location.href = "bemvinda.html";
+}, 1500);
     }
   });
 }
